@@ -1,0 +1,27 @@
+{
+  "project": "founder7000",
+  "version": "0.1.0",
+  "updated": "2026-06-08",
+  "status": "active",
+  "phase": "planning_research",
+  "repo": {
+    "host": "github_and_forgejo",
+    "owner": "itsomu / omu-ops",
+    "name": "founder7000",
+    "visibility": "public",
+    "github_url": "https://github.com/itsomu/founder7000",
+    "forgejo_url": "http://100.69.160.28:3000/omu-ops/founder7000"
+  },
+  "pipeline": {
+    "epic": null,
+    "phase": "planning_research",
+    "dispatch_allowed": false,
+    "open_questions": [
+      "What is the first audience wedge?",
+      "What are the first three starter workflows?",
+      "What is the Tecto vs Founder7000 brand relationship?",
+      "What should be free vs member-only?",
+      "Which community platform should be tested first?"
+    ]
+  }
+}
